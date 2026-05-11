@@ -10,9 +10,22 @@
 		28EB4E802F5558C500442244 /* IOSAudioAppMarch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IOSAudioAppMarch.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		2877CBB62F5F781100287D79 /* Exceptions for "IOSAudioAppMarch" folder in "IOSAudioAppMarch" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 28EB4E7F2F5558C500442244 /* IOSAudioAppMarch */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		28EB4E822F5558C500442244 /* IOSAudioAppMarch */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				2877CBB62F5F781100287D79 /* Exceptions for "IOSAudioAppMarch" folder in "IOSAudioAppMarch" target */,
+			);
 			path = IOSAudioAppMarch;
 			sourceTree = "<group>";
 		};
@@ -256,6 +269,8 @@
 				DEVELOPMENT_TEAM = 68BJN9S5DJ;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = IOSAudioAppMarch/Info.plist;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Please Allow";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -288,6 +303,8 @@
 				DEVELOPMENT_TEAM = 68BJN9S5DJ;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = IOSAudioAppMarch/Info.plist;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Please Allow";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
